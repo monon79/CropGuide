@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Crop Water Guide</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            padding: 0;
+            background: #f5f5f5;
+        }
+
+        header {
+            background: green;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background: darkgreen;
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        .container {
+            width: 85%;
+            margin: auto;
+            padding: 20px;
+        }
+
+        h2 {
+            color: green;
+        }
+
+        .box {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+        }
+
+        .team {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .team-card {
+            background: white;
+            width: 30%;
+            min-width: 250px;
+            padding: 20px;
+            text-align: center;
+            border: 1px solid #ccc;
+        }
+
+        .team-card img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+        }
+
+        footer {
+            background: green;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🌾 Crop Water Guide</h1>
+    <p>Efficient Irrigation for Sustainable Agriculture</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="crops.html">Crop Data</a>
+    <a href="calculator.html">Calculator</a>
+</nav>
+
+<div class="container">
+
+    <!-- About Section -->
+    <div class="box">
+        <h2>About This Project</h2>
+        <p>
+            The <b>Crop Water Requirement Guide</b> is an educational website
+            made for Agricultural Engineering students and irrigation planners.
+        </p>
+
+        <p>
+            It helps users understand how much water different crops need
+            during their growing season.
+        </p>
+
+        <p>
+            Agriculture uses about <b>70% of freshwater</b> in the world.
+            Proper irrigation planning helps save water and improve crop production.
+        </p>
+
+        <p>
+            This project is based on <b>FAO CROPWAT 8.0</b> methodology
+            and uses the standard formula for crop water calculation.
+        </p>
+    </div>
+
+    <!-- Formula Section -->
+    <div class="box">
+        <h2>Main Formula</h2>
+        <h3>ETc = Kc × ET₀</h3>
+
+        <p><b>ETc</b> = Crop Evapotranspiration</p>
+        <p><b>Kc</b> = Crop Coefficient</p>
+        <p><b>ET₀</b> = Reference Evapotranspiration</p>
+    </div>
+
+    <!-- Working Steps -->
+    <div class="box">
+        <h2>How It Works</h2>
+
+        <p><b>Step 1:</b> Collect climate data like temperature, humidity, wind speed and sunshine.</p>
+
+        <p><b>Step 2:</b> Calculate ET₀ using Penman-Monteith equation.</p>
+
+        <p><b>Step 3:</b> Apply crop coefficient (Kc).</p>
+
+        <p><b>Step 4:</b> Make irrigation schedule using rainfall and ETc values.</p>
+    </div>
+
+    <!-- Team Section -->
+    <div class="box">
+        <h2>Project Team</h2>
+
+        <div class="team">
+
+            <div class="team-card">
+                <img src="monon.png" alt="Monon">
+                <h3>Biswas Monon Rahman</h3>
+                <p>ID: 2205040</p>
+                <p>Level 3 Semester 2</p>
+                <p>Agricultural Engineering, BAU</p>
+            </div>
+
+            <div class="team-card">
+                <img src="Jennifer.png" alt="Jennifer">
+                <h3>Anindita Janefer Palma</h3>
+                <p>ID: 220555</p>
+                <p>Level 3 Semester 2</p>
+                <p>Agricultural Engineering, BAU</p>
+            </div>
+
+            <div class="team-card">
+                <img src="Baishakhi.png" alt="Baishakhi">
+                <h3>Baishakhi Biswas</h3>
+                <p>ID: 220556</p>
+                <p>Level 3 Semester 2</p>
+                <p>Agricultural Engineering, BAU</p>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Crop Water Guide | The Cropwat IWM Team</p>
+</footer>
+
+</body>
+</html>
